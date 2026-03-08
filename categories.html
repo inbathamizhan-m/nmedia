@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="categories.css">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <title>Green@Home </title>
+    <link rel="icon" href="image/logo1.jpeg">
+</head>
+
+<body>
+    <!--home page nave bar-->
+    <section id="header">
+        <img class="logo" src="image/name1.png">
+        <div>
+            <ul id="navbar">
+                <li><a class="active" href="home.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </section>
+    <!--end-->
+    <!--prodect section-->
+    <section class="prodect">
+        <h1>outdoor plants</h1>
+        <div class="prodect-container" id="products">
+
+
+        </div>
+    </section>
+    <!--end-->
+
+    <!--buttom footer section-->
+    <footer>
+        <div class="col">
+            <img class="logo" src="image/logo.png">
+            <h4>Contact</h4>
+            <p><strong>Address :</strong> fghjkhgfdxfcgvhbjkjhgfdsadfghjkhgfdxcvbnjkjuytrsdfghjhytrewqasxcvghj</p>
+            <p><strong>Phone :</strong> 1234567898765432345678</p>
+            <p><strong>Hours :</strong> 10:00 - 18:00, MON - SAT</p>
+        </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About Us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <div class="col">
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class="icon">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+            <h4>Secured Payment gateways</h4>
+            <img src="image/pay/pay.png">
+        </div>
+        <div class="Copyright">
+            <p>Terms & Conditions
+            <p>
+        </div>
+    </footer>
+    <!--end-->
+    <script>
+        /* products list */
+
+        const products = [
+            {
+                n_product: "hibiscus",
+                t_product: "flower",
+                tag_product: "hibiscus flower flowers outdoor",
+                price: "100",
+                img_product: "image/plants/flowers/hibiscus.jpg",
+            },
+            {
+                n_product: "jungle geranium",
+                t_product: "flower",
+                tag_product: "jungle geranium flower flowers outdoor",
+                price: "100",
+                img_product: "image/plants/flowers/jungle_geranium.jpg",
+            },
+            {
+                n_product: "jasmine flower",
+                t_product: "flower",
+                tag_product: "Jasmine flower flowers outdoor ",
+                price: "100",
+                img_product: "image/plants/flowers/Jasmine.jpg",
+            },
+            {
+                n_product: "crossandra flower",
+                t_product: "flower",
+                tag_product: "crossandra flower flowers outdoor",
+                price: "100",
+                img_product: "image/plants/flowers/crossandra.jpg",
+            },
+            {
+                n_product: "panner rose",
+                t_product: "flower",
+                tag_product: "panner rose flower flowers outdoor",
+                price: "100",
+                img_product: "image/plants/flowers/paneer_rose.jpg",
+            },
+            {
+                n_product: "banyan tree",
+                t_product: "tree",
+                tag_product: "banyan tree trees outdoor",
+                price: "100",
+                img_product: "image/plants/tree/Banyan.jpg",
+            },
+            {
+                n_product: "Coconut tree",
+                t_product: "tree",
+                tag_product: "Coconut tree trees outdoor",
+                price: "100",
+                img_product: "image/plants/tree/Coconut.jpg",
+            },
+            {
+                n_product: "Pomegranate tree",
+                t_product: "tree",
+                tag_product: "Pomegranate tree trees outdoor",
+                price: "100",
+                img_product: "image/plants/tree/Pomegranate.jpg",
+            },
+            {
+                n_product: "Coconut tree",
+                t_product: "tree",
+                tag_product: "Coconut tree trees outdoor",
+                price: "100",
+                img_product: "image/plants/tree/Coconut.jpg",
+            },
+
+        ];
+
+        /* product random suffleing */
+        function shufflearray(ar) {
+            for (let i = ar.length - 1; i > 0; i--) {
+                let j = Math.floor(Math.random() * (i + 1));
+                [ar[i], ar[j]] = [ar[j], ar[i]];
+            }
+        }
+
+        shufflearray(products);
+
+
+        for (let i = 0; i < products.length; i++) {
+            document.getElementById("products").innerHTML += `
+    <div class="prodects">
+        
+        <a href="product.html?name=`+ products[i].n_product + `&type=` + products[i].t_product + `&price=` + products[i].price + `&img=` + products[i].img_product + `">
+        <div class="im"><img src="`+ products[i].img_product + `"></div>
+
+            <div class="prodect-name">
+                <span>`+ products[i].t_product + `</span>
+                <h5>`+ products[i].n_product + `</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>$`+ products[i].price + `</h4>
+                <p class="tag" hidden>`+ products[i].tag_product + `</p>
+
+            </div>
+            <i class="fal fa-shopping-cart shop"></i>
+        </a>
+    </div>`;
+
+        };
+
+    </script>
+
+</body>
+
+</html>

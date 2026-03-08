@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Green@Home </title>
+    <link rel="icon" href="image/logo1.jpeg">
+    <link rel="stylesheet" href="hpage.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <style>
+        /*scroll effect*/
+        @keyframes scrollef {
+            from {
+                opacity: 0;
+                scale: 0.9;
+            }
+
+            to {
+                opacity: 1;
+                scale: 1;
+            }
+        }
+
+        #feature{
+            animation: scrollef linear;
+            animation-timeline: view();
+            animation-range: entry 0% cover 40%;
+        }
+
+        /*hero section apper effect*/
+        @keyframes apper {
+            from{
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        #hero h1,
+        #hero button {
+            opacity: 0;
+            animation: apper 1.5s ease forwards;
+        }
+
+        #hero h1 {
+            animation-delay: 0.3s;
+        }
+
+        #hero button {
+            animation-delay: 0.8s;
+        }
+
+        /*end*/
+    </style>
+
+</head>
+
+<body>
+
+    <!--home page nave bar-->
+    <section id="header">
+        <img class="logo" src="image/name1.png">
+        <div>
+            <ul id="navbar">
+                <i id="close" class="fa-solid fa-xmark"></i>
+                <li><a class="active" href="home.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div id="mobile">
+            <i id="bar" class="fa-solid fa-outdent"></i>
+        </div>
+    </section>
+    <!--end-->
+
+    <!--hero image and text-->
+    <section id="hero">
+        <h1>MAKE PLACE BETTER</h1>
+        <a href="shop.html"><button>SHOP </button></a>
+    </section>
+    <!--end-->
+
+    <!--features display-->
+    <section id="feature" class="f-section-pad">
+        <div class="fe-box">
+            <img src="image/features/f1.png" alt="">
+            <h6>Online Order</h6>
+        </div>
+        <div class="fe-box">
+            <img src="image/features/f2.png" alt="">
+            <h6>Free Shipping</h6>
+        </div>
+        <div class="fe-box">
+            <img src="image/features/f3.png" alt="">
+            <h6>Save Money</h6>
+        </div>
+        <div class="fe-box">
+            <img src="image/features/f4.png" alt="">
+            <h6>Promotions</h6>
+        </div>
+        <div class="fe-box">
+            <img src="image/features/f5.png" alt="">
+            <h6>Happy sale</h6>
+        </div>
+        <div class="fe-box">
+            <img src="image/features/f6.png" alt="">
+            <h6>24/7 Support</h6>
+        </div>
+    </section>
+    <!--end-->
+
+    <!--categories section-->
+    <p class="category-name">categories</p>
+    <section class="category">
+        <a href="categories.html" class="category-box">
+            <div class="dark-overlay"></div>
+            <h3>InDoor</h3>
+        </a>
+        <a href="categories.html" class="category-box">
+            <div class="dark-overlay"></div>
+            <h3>OutDoor</h3>
+        </a>
+        <a href="categories.html" class="category-box">
+            <div class="dark-overlay"></div>
+            <h3>Flowers</h3>
+        </a>
+        <a href="categories.html" class="category-box">
+            <div class="dark-overlay"></div>
+            <h3>Trees</h3>
+        </a>
+        <a href="#" class="category-box">
+            <div class="dark-overlay"></div>
+            <h3>Pots</h3>
+        </a>
+        <a href="categories.html" class="category-box">
+            <div class="dark-overlay"></div>
+            <h3>Vegetables</h3>
+        </a>
+        <a href="categories.html" class="category-box">
+            <div class="dark-overlay"></div>
+            <h3>Fruits</h3>
+        </a>
+        <a href="categories.html" class="category-box">
+            <div class="dark-overlay"></div>
+            <h3>Herbs</h3>
+        </a>
+        <a href="categories" class="category-box">
+            <div class="dark-overlay"></div>
+            <h3>Seeds</h3>
+        </a>
+        <a href="categories" class="category-box">
+            <div class="dark-overlay"></div>
+            <h3>Sand</h3>
+        </a>
+    </section>
+    <!--end-->
+
+    <!--bnner and offer section-->
+    <section id="banner">
+        <h2><span>20% OFF</span> an first order</h2>
+    </section>
+    <!--end-->
+
+    <!--buttom footer section-->
+    <footer>
+        <div class="col">
+            <img class="logo" src="image/logo.png">
+            <h4>Contact</h4>
+            <p><strong>Address :</strong>  No.13 muthunager thirukandasvaram nellikkupam cuddalor</p>
+            <p><strong>Phone :</strong> 9884969877, 6379840019, 8807775175</p>
+            <p><strong>Hours :</strong> 10:00 - 18:00, MON - SAT</p>
+        </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About Us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <div class="col">
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class="icon">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+            <h4>Secured Payment gateways</h4>
+            <img src="image/pay/pay.png">
+        </div>
+        <div class="Copyright">
+            <p>Terms & Conditions
+            <p>
+        </div>
+    </footer>
+    <!--end-->
+    <script src="hpage.js"></script>
+</body>
+
+</html>

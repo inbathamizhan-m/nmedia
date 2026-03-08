@@ -1,0 +1,308 @@
+/*general*/
+* {
+    text-decoration: none;
+    font-family: 'popping', sans-serif;
+    margin: 0;
+
+
+}
+
+/*end*/
+
+
+/* navegation bar*/
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1rem;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+    position: sticky;
+    top: 0;
+    left: 0;
+    height: 2.5rem;
+    z-index: 2;
+}
+
+/*logo*/
+#header .logo {
+    width: 24rem;
+    height: auto;
+}
+
+#navbar {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*elemont in navbar*/
+#navbar li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+}
+
+#navbar li a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+
+    transition: 0.3s ease;
+}
+
+#navbar li a:hover,
+#navbar li a.active {
+    color: #18914a;
+}
+
+/*underline*/
+#navbar li a.active::after,
+#navbar li a:hover::after {
+    content: '';
+    width: 30%;
+    height: 2px;
+    background: #18914a;
+    position: absolute;
+    bottom: -4px;
+    left: 20px;
+}
+
+#page-header {
+    padding-top: 30px;
+    background-image: url(image/knowus.jpg);
+    width: 100%;
+    height: 20rem;
+    background-size: cover;
+}
+
+
+/* contact */
+#contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#contact h1 {
+    padding-top: 50px;
+    padding-bottom: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: capitalize;
+    width: 100%;
+    text-align: center;
+}
+
+#contact .detials {
+    margin-top: 20px;
+    padding-left: 30px;
+    width: 47%;
+    list-style: none;
+}
+
+#contact .detials span {
+    color:#18914a;
+    font-weight: 600
+}
+
+#contact .detials h2 {
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+#contact .detials h3 {
+    margin-top: 20px;
+    margin-left: 40px;
+}
+
+#contact .detials div {
+    margin-left: 40px;
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#contact .detials div li {
+    display: flex;
+    width: 100%;
+    margin: 20px 0px;
+}
+
+#contact .detials div li i {
+    font-size: 25px;
+    margin-right: 10px;
+    color: #18914a;
+}
+
+#contact .detials div li p {
+    font-size: 19px;
+}
+
+.map-container {
+    margin-top: 30px;
+}
+/* end */
+
+/* message section */
+#contactform {
+    margin: 60px 0px;
+    display: flex;
+    flex-wrap: wrap;
+}
+#contactform h1{
+    text-transform: capitalize;
+    text-align: center;
+    margin-bottom: 30px;
+    padding-left: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#contactform h1:nth-child(1){
+    width: 60%;
+}
+#contactform h1:nth-child(2){
+    width: 30%;
+}
+.message{
+    width: 70%;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+#contactform .message label {
+    padding-left: 40px;
+    font-weight: 500;
+    align-self: center;
+    width: 10%;
+    margin: 20px 0px;
+}
+
+input,
+textarea {
+    width: 70%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    border-color:#18914a;
+    box-shadow: 0 0 0 2px rgba(24, 145, 74, 0.2);
+}
+input::placeholder,
+textarea::placeholder{
+    color: #18914a;
+}
+#contactform .message:has(input[type="text"]:focus) input:nth-child(2)::placeholder,
+#contactform .message:has(input[type="tel"]:focus) input:nth-child(4)::placeholder,
+#contactform .message:has(input[type="email"]:focus) input:nth-child(6)::placeholder,
+#contactform .message:has(textarea:focus) textarea::placeholder{
+    color: black;
+}
+
+
+#contactform button{
+    margin-top: 15px;
+    background-color: #05d15a;
+    font-size: 25px;
+    height: 50px;
+    margin-left: 170px;
+    width: 60%;
+    border: none;
+    transition: 0.5s ease;
+    border-radius: 20px;
+}
+#contactform button:hover{
+    transform: translateY(-10px);
+}
+
+/* customer care */
+#customer-care{
+    margin-left: 30px;
+}
+
+#customer-care .care{
+    align-items: center;
+    width: 30%;
+    display: flex;
+    margin-bottom: 15px;
+}
+#customer-care .care img{
+    width: 120px;
+    border-radius: 60px;
+}
+#customer-care .care div{
+    margin-left: 20px;
+    padding-bottom: 10px;
+}
+
+/* buttom footer*/
+footer .logo {
+    width: 10rem;
+    height: 8.5rem;
+    padding-bottom: 30px;
+}
+
+.icon {
+    font-size: 30px;
+    padding-left: 10px;
+    width: 8rem;
+    display: flex;
+}
+
+footer {
+    padding: 60px 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: #f4faf4;
+}
+
+footer .col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+footer h4 {
+    padding-top: 10px;
+    padding-bottom: 15px;
+    font-size: 18px;
+    font-style: oblique;
+}
+
+footer p {
+    padding: 5px;
+    padding-left: 10px;
+    font-size: 13px;
+    color: #222;
+    margin: 0 0 8px 0;
+}
+
+footer strong {
+    color: #222;
+}
+
+footer a {
+    padding-left: 10px;
+    font-size: 13px;
+    text-decoration: none;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+footer .Copyright {
+    padding-top: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+/*end*/
